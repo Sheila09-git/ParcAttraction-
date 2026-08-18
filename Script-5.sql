@@ -171,3 +171,65 @@ CREATE TABLE concours_photo (
     concours_id     INT NOT null references concours(id),         
     utilisateur_id  INT NOT NULL references utilisateur(id)        
 );
+alter table utilisateur add column mobile INT 
+alter table utilisateur add column token  VARCHAR(32)
+alter table utilisateur modify  token  VARCHAR(255)
+UPDATE utilisateur SET email_verifie = 1 WHERE email = 'sheilamatch14@gmail.com';
+delete from utilisateur where email="xxxwest43@gmail.com";
+delete from utilisateur where email="laetifo2@gmail.com";
+alter table utilisateur modify  mobile VARCHAR(255)
+INSERT INTO attraction (nom, description, type, age_min, places_dispo, statut, image, date_creation)
+VALUES ('Montagne Russe Infernale', 'Une attraction à sensations fortes avec des loopings vertigineux.', 'Sensations fortes', 12, 20, 'actif', 'montagne_russe.jpg', NOW());
+INSERT INTO attraction (nom, description, type, age_min, places_dispo, statut, image, date_creation)
+VALUES ('Le Château Hanté', 'Une visite terrifiante dans un manoir rempli de mystères.', 'Horreur', 10, 15, 'actif', 'chateau_hante.jpg', NOW());
+INSERT INTO attraction (nom, description, type, age_min, places_dispo, statut, image, date_creation)
+VALUES ('Carrousel Enchanté', 'Un manège magique pour toute la famille.', 'Famille', 0, 30, 'actif', 'carrousel.jpg', NOW());
+alter table reservation add column nombre_personnes INT;
+INSERT INTO plage_horaire 
+(jour_semaine, heure_debut, heure_fin, capacite_max, places_restantes, attraction_id)
+VALUES
+('lundi', '10:00', '11:00', 30, 30, 3),
+('lundi', '14:00', '15:00', 30, 30, 3),
+('mercredi', '10:00', '11:00', 20, 20, 3),
+('samedi', '16:00', '17:00', 40, 40, 3);
+insert into utilisateur (id
+nom,
+prenom,
+email,
+mdp_hash,
+role,
+email_verifie,
+token_verif,
+jetons,
+date_creation,
+mobile,
+token) values() ;
+INSERT INTO utilisateur
+(
+nom,
+prenom,
+email,
+mdp_hash,
+role,
+email_verifie,
+token_verif,
+jetons,
+date_creation,
+mobile,
+token
+)
+
+VALUES
+(
+'Admin',
+'WonderLand',
+'parcattraction0@gmail.com',
+'$2y$10$KBcugIBOu21byuw8JZmF2OeUNFvsOS2HOU6H7bKslCmv.bYHua.ou',
+'admin',
+1,
+NULL,
+0,
+NOW(),
+'0622532269',
+NULL
+);

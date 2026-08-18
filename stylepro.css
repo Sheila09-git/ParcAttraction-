@@ -1,0 +1,51 @@
+.navbar-brand {
+  color: black;
+  font-size: 30px;
+}
+.connex {
+  background-color: palevioletred;
+}
+.connex:hover {
+  background-color: white;
+}
+.custom-navbar {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+.custom-navbar .nav-link {
+  color: palevioletred;
+  font-size: 18px;
+  margin: 0 12px;
+  font-weight: bold;
+}
+
+.custom-navbar .nav-link:hover {
+  color: black;
+}
+main .container {
+  padding-top: 100px;
+}
+.hero-profil {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  padding: 70px 0;
+  margin-bottom: 40px;
+}
+
+.hero-profil h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.hero-profil p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}

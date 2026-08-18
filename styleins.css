@@ -1,0 +1,62 @@
+body {
+  position: relative;
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("images/téléchargement.jpeg");
+  background-size: cover;
+  filter: blur(8px);
+  z-index: -1;
+}
+.veri {
+  background-color: #f57b7b;
+  border-color: #f57b7b;
+  color: rgb(0, 0, 0);
+}
+
+.veri:hover {
+  background-color: #f57b7b;
+  border-color: #f57b7b;
+  cursor: pointer;
+}
+.connex {
+  color: black;
+}
+
+.connex:hover {
+  color: palevioletred;
+}
+.align {
+  align-items: center;
+  justify-content: center;
+}
+.search-section {
+  margin-top: -40px;
+  position: relative;
+  z-index: 10;
+}
+.search-bar {
+  width: 100%;
+  border: none;
+  border-radius: 50px;
+  padding: 18px 25px;
+  font-size: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+.navbar-brand {
+  color: black;
+  font-size: 30px;
+}
+.connex {
+  background-color: palevioletred;
+}
+.connex:hover {
+  background-color: white;
+}
